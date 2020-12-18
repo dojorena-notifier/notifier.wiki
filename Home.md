@@ -20,7 +20,7 @@
 * > users:read.email
 * > users:write
 
-6. Click **reinstall your app** for these changes to take effect 
+6. Click on **Reinstall your app** for these changes to take effect 
 
 7. In the **OAuth Tokens & Redirect URLs** section on the same page click **Install to workspace** -> **Allow**
 
