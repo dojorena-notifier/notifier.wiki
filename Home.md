@@ -26,4 +26,4 @@
 
 8. Go to your Slack workspace and add the bot to the slack channel you want the notifications to be posted in
 
-9. Copy the Bot User OAuth Access Token, paste in the **Slack token** field in Notification for game web page and specify the slack channel you want the notifications to be posted in
+9. Copy the Bot User OAuth Access Token, paste it in the **Slack token** field in Notification for game web page and specify the slack channel you want the notifications to be posted in
